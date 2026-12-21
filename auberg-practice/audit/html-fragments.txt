@@ -1,0 +1,57 @@
+Аудит auberg.pro от 20.12.2026
+Снимок HTML с сервера до выполнения JavaScript.
+Числа относятся ко всему документу, включая меню, всплывающие формы и подвал.
+
+https://auberg.pro/
+HTTP 200
+
+Фрагменты исходного HTML
+<title>Детейлинг центр Ауберг в Тюмени, студия детейлинга авто</title>
+<meta name="description" content="Первый детейлинг центр в Тюмени — Auberg. Полный комплекс работ по детейлингу интерьера и экстерьера автомобиля. Выгодная накопительная система скидок. Весь спектр детейлинг услуг в едином пространстве. Звоните 8 (3452) 57-57-44" />
+<link rel="canonical" href="https://auberg.pro/" />
+<h1 class="display hero__title"><span class="l">Детейлинг-центр</span> <span class="l">полного цикла</span></h1>
+
+Длина title – 55 знаков. Длина description – 228 знаков.
+Заголовков h1 – 1. Изображений img – 32. Без атрибута alt – 0, с пустым alt – 4, без title – 32.
+Повторяющийся alt «Автомобиль в студии Auberg» встречается 17 раз.
+
+Примеры img. Перечень вариантов размера srcset сокращён.
+<img width="1024" height="768" src="https://auberg.pro/wp-content/uploads/2024/01/IMG_8659-1024x768.jpg" class="attachment-large size-large" alt="Автомобиль в студии Auberg" loading="lazy" decoding="async" sizes="(min-width: 1024px) 50vw, 85vw" srcset="…" />
+<img width="1024" height="768" src="https://auberg.pro/wp-content/uploads/2024/01/IMG_8657-1024x768.jpg" class="attachment-large size-large" alt="Автомобиль в студии Auberg" loading="lazy" decoding="async" sizes="(min-width: 1024px) 50vw, 85vw" srcset="…" />
+
+------------------------
+
+https://auberg.pro/kuzov/polirovka-avtomobilya/
+HTTP 200
+
+Фрагменты исходного HTML
+<title>Полировка фар в Тюмени, полировка авто в Тюмени цена</title>
+<meta name="description" content="Полировка лакокрасочного покрытия в Детейлинг центре Auberg. Восстановление насыщенного цвета кузова. Удаление царапин, микротрещин лака и небольших дефектов покрытия. Премиальные материалы и составы от лучших мировых производителей с гарантией до 10 лет. Выгодная накопительная система скидок. Звоните 8 (3452) 57-57-44" />
+<link rel="canonical" href="https://auberg.pro/kuzov/polirovka-avtomobilya/" />
+<h1 class="h1 phero__title">Полировка автомобиля</h1>
+
+Длина title – 52 знака. Длина description – 320 знаков.
+Заголовков h1 – 1. Изображений img – 35. Без атрибута alt – 0, с пустым alt – 6, без title – 35.
+Повторяющийся alt «Автомобиль в студии Auberg» встречается 17 раз.
+
+Примеры img. Перечень вариантов размера srcset сокращён.
+<img width="1920" height="1280" src="https://auberg.pro/wp-content/uploads/2024/01/полировка-автомобиля.jpg" class="attachment-full size-full wp-post-image" alt="" loading="eager" fetchpriority="high" sizes="100vw" decoding="async" srcset="…" />
+
+------------------------
+
+https://auberg.pro/portfolio/
+HTTP 200
+
+Фрагменты исходного HTML
+<title>Портфолио - Детейлинг центр Ауберг в Тюмени, студия детейлинга авто</title>
+Тег meta name="description" отсутствует.
+<link rel="canonical" href="https://auberg.pro/portfolio/" />
+<h1 class="h1 phero__title">Портфолио</h1>
+
+Длина title – 67 знаков.
+Заголовков h1 – 1. Изображений img – 53. Без атрибута alt – 0, с пустым alt – 1, без title – 53.
+Повторяющийся alt «Работа детейлинг-центра Auberg» встречается 44 раза.
+
+Примеры img. Перечень вариантов размера srcset сокращён.
+<img width="1024" height="768" src="https://auberg.pro/wp-content/uploads/2023/12/slider_1-1024x768.jpg" class="attachment-large size-large" alt="Работа детейлинг-центра Auberg" loading="lazy" decoding="async" sizes="(min-width: 1080px) 33vw, (min-width: 720px) 50vw, 100vw" srcset="…" />
+<img width="1024" height="683" src="https://auberg.pro/wp-content/uploads/2024/01/Mercedes_S560_полная-оклейка-1-1024x683.jpg" class="attachment-large size-large" alt="Работа детейлинг-центра Auberg" loading="lazy" decoding="async" sizes="(min-width: 1080px) 33vw, (min-width: 720px) 50vw, 100vw" srcset="…" />

@@ -1,0 +1,26 @@
+Фотографии центра «Ауберг» в локальном учебном проекте
+Дата обращения 20.12.2026
+Источник https://auberg.pro/
+
+Галерея
+studio    https://auberg.pro/wp-content/uploads/2023/12/slider_1.jpg
+lexus     https://auberg.pro/wp-content/uploads/2024/01/IMG_0880-1024x768.jpg
+team      https://auberg.pro/wp-content/uploads/2024/01/IMG_1455-1024x768.jpg
+
+Карточки услуг
+ceramic    https://auberg.pro/kuzov/keramicheskoe-pokrytie/
+    https://auberg.pro/wp-content/uploads/2024/01/ГЛАВНАЯ1-1.jpg
+film    https://auberg.pro/kuzov/okleika-antigraviynoi-plenkoi/
+    https://auberg.pro/wp-content/uploads/2024/01/Антигравийная-пленка.jpg
+polish    https://auberg.pro/kuzov/polirovka-avtomobilya/
+    https://auberg.pro/wp-content/uploads/2024/01/полировка-автомобиля.jpg
+salon    https://auberg.pro/salon/khimchistka-salona/
+    https://auberg.pro/wp-content/uploads/2024/01/ГЛАВНАЯ-7.jpg
+wash    https://auberg.pro/kuzov/avtomoechnyi-kompleks/
+    https://auberg.pro/wp-content/uploads/2024/01/автомоечный-комплекс.jpg
+
+Оригиналы JPEG в tests/original служат контрольным набором для сравнения скорости. На рабочей странице используются WebP. Изображения принадлежат их правообладателям. Проект предназначен для локального учебного показа.
+
+Шрифт Manrope
+https://github.com/googlefonts/manrope
+SIL Open Font License 1.1, текст в public/assets/fonts/OFL.txt.

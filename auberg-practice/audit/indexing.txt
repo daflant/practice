@@ -1,0 +1,23 @@
+Аудит auberg.pro от 20.12.2026
+
+https://auberg.pro/robots.txt — HTTP 200.
+https://auberg.pro/sitemap.xml — HTTP 301 → https://auberg.pro/sitemap_index.xml — HTTP 200.
+Файлы robots.txt и sitemap_index.xml сохранены в исходном виде.
+
+Дочерние карты из индекса
+post-sitemap.xml    HTTP 200    39 URL
+page-sitemap.xml    HTTP 200    9 URL
+auberg_news-sitemap.xml    HTTP 200    102 URL
+category-sitemap.xml    HTTP 200    4 URL
+
+В картах 154 адреса страниц. Повторений нет. Адреса изображений не учитывались.
+Проверена структура XML и наличие следующих страниц в дочерних картах.
+https://auberg.pro/ — есть
+https://auberg.pro/kuzov/polirovka-avtomobilya/ — есть
+https://auberg.pro/portfolio/ — есть
+https://auberg.pro/kuzov/avtomoechnyi-kompleks/ — есть
+https://auberg.pro/price/ — есть
+https://auberg.pro/kontakty/ — есть
+https://auberg.pro/stock/ — есть
+
+Пустое правило Disallow для User-agent: * не запрещает обход. Переадресация на доступный индекс карт исправна. Проверка не подтверждает фактическую индексацию всех URL поисковиками.
